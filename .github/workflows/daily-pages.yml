@@ -1,0 +1,53 @@
+name: Daily Comparison Pages Drip (10 pages/day)
+
+on:
+  schedule:
+    - cron: "30 8 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Number of queued pages to publish"
+        required: false
+        default: "10"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-pages-drip
+  cancel-in-progress: false
+
+jobs:
+  drip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Drip next batch of queued pages
+        env:
+          DRIP_COUNT: ${{ github.event.inputs.count || '10' }}
+        run: |
+          python3 scripts/drip_pages.py --count "$DRIP_COUNT"
+
+      - name: Run site and humanizer validation tests
+        run: |
+          python3 -m unittest discover -s tests -v
+
+      - name: Commit and push updated pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pages_active.json data/pages_queue.json docs/ llms.txt
+          if git diff --cached --quiet; then
+            echo "No queued pages left to commit."
+            exit 0
+          fi
+          TOTAL=$(python3 -c 'import json; print(len(json.load(open("data/pages_active.json"))))')
+          git commit -m "Publish scheduled batch of Shopify app comparison pages (active: ${TOTAL})"
+          git push origin main

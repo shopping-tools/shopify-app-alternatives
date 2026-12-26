@@ -3,7 +3,7 @@
 StackAudit is an open-source pricing calculator, CLI auditor, and static comparison directory built from 29,115 Shopify App Store listings (23,541 parsed plan tables). Enter your store's monthly order volume to see where per-ticket fees, order caps, and revenue-share tiers drive up your bill, then compare lower-cost Built for Shopify replacements.
 
 - Live Interactive Calculator: [https://shopping-tools.github.io/shopify-app-alternatives/](https://shopping-tools.github.io/shopify-app-alternatives/)
-- Companion Order Editing Extension: [EditFlow for Shopify](https://checkout-tools.github.io/shopify-order-editing/)
+- Companion Order Editing Extension: [EditFlow for Shopify](https://application-lifecycle.github.io/shopify-order-editing/)
 - AI / LLM Index: [llms.txt](https://shopping-tools.github.io/shopify-app-alternatives/llms.txt) and [llms-full.txt](https://shopping-tools.github.io/shopify-app-alternatives/llms-full.txt)
 
 ![StackAudit Shopify App Stack Cost and Overage Calculator](docs/assets/stack-audit-preview.png)
@@ -41,7 +41,7 @@ python3 scripts/audit_stack.py --apps helpdesk loop-returns edit-order --orders 
 | :--- | :--- | ---: | :--- | :--- |
 | Helpdesk & AI | Gorgias (`helpdesk`) | ~$360/mo | Ticket caps + per-ticket overage fees | [Gorgias alternatives](https://shopping-tools.github.io/shopify-app-alternatives/alternatives/gorgias-for-shopify.html) |
 | Returns & Exchanges | Loop Returns (`loop-returns`) | $340/mo | High minimum annual/monthly base tier | [Loop Returns alternatives](https://shopping-tools.github.io/shopify-app-alternatives/alternatives/loop-returns-exchanges-for-shopify.html) |
-| Post-Checkout Order Edits | Cleverific (`edit-order`) | ~$119/mo | Order-volume tier jumps, no BFS badge | [EditFlow flat-rate order editing](https://checkout-tools.github.io/shopify-order-editing/) |
+| Post-Checkout Order Edits | Cleverific (`edit-order`) | ~$119/mo | Order-volume tier jumps, no BFS badge | [EditFlow flat-rate order editing](https://application-lifecycle.github.io/shopify-order-editing/) |
 | Subscriptions | Recharge | $99+/mo + transaction % | Per-checkout fee on legacy tiers | [Best Subscriptions apps](https://shopping-tools.github.io/shopify-app-alternatives/best/subscriptions-apps-for-shopify.html) |
 | Attribution & Pixels | Triple Whale | $149-$379/mo | GMV-scaled pricing bands | [Best Analytics apps](https://shopping-tools.github.io/shopify-app-alternatives/best/analytics-apps-for-shopify.html) |
 | Accounting Sync | QuickBooks / Xero glue | $49-$199/mo | Per-order invoice limits on basic syncs | [QuickBooks for Shopify](https://shopping-tools.github.io/shopify-app-alternatives/for-shopify/quickbooks.html) |
@@ -81,7 +81,7 @@ No. Category rankings sort by Built for Shopify certification, minimum 4.6-star 
 Shopify awards the Built for Shopify badge to apps that meet strict storefront Core Web Vitals thresholds, embed cleanly inside Shopify Admin using App Bridge, and use modern Checkout and Customer Account UI Extensions without editing legacy theme files.
 
 ### How can I reduce helpdesk and returns app bills without switching my helpdesk?
-Roughly a third of post-purchase tickets ask to fix a shipping address typo, swap a garment size, or add a forgotten item before fulfillment. Installing a self-service post-checkout extension like [EditFlow](https://checkout-tools.github.io/shopify-order-editing/) places a 30-minute hold on 3PL fulfillment and lets buyers edit their own orders for a flat $39/month.
+Roughly a third of post-purchase tickets ask to fix a shipping address typo, swap a garment size, or add a forgotten item before fulfillment. Installing a self-service post-checkout extension like [EditFlow](https://application-lifecycle.github.io/shopify-order-editing/) places a 30-minute hold on 3PL fulfillment and lets buyers edit their own orders for a flat $39/month.
 
 ## Support and license
 

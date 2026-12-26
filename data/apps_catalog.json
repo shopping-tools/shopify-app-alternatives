@@ -3,14 +3,14 @@
   "siteTagline": "Shopify App Alternatives & True Pricing Calculator",
   "repoUrl": "https://github.com/shopping-tools/shopify-app-alternatives",
   "siteBaseUrl": "https://shopping-tools.github.io/shopify-app-alternatives",
-  "companionOrderEditUrl": "https://checkout-tools.github.io/shopify-order-editing/",
-  "companionOrderEditRepo": "https://github.com/checkout-tools/shopify-order-editing",
+  "companionOrderEditUrl": "https://application-lifecycle.github.io/shopify-order-editing/",
+  "companionOrderEditRepo": "https://github.com/application-lifecycle/shopify-order-editing",
   "lastVerified": "2026-12-26",
   "storeStats": {
     "totalCatalogApps": 29190,
-    "deeplyAnalyzedApps": 24117,
+    "deeplyAnalyzedApps": 25896,
     "builtForShopifyApps": 2072,
-    "appsWithOverageFees": 20409,
+    "appsWithOverageFees": 21893,
     "indexedComparisonApps": 564
   },
   "apps": {

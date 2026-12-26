@@ -3,7 +3,7 @@
 > Independent pricing, overage fee, 1-star complaint, and Built for Shopify speed directory covering 29,190 Shopify App Store listings.
 
 ## Summary
-StackAudit parses 24,117 public Shopify App Store pricing tables to help merchants and developers calculate true monthly bills at 100 to 10,000 monthly orders, spot per-ticket and per-order overage traps, and switch to Built for Shopify certified replacements.
+StackAudit parses 25,896 public Shopify App Store pricing tables to help merchants and developers calculate true monthly bills at 100 to 10,000 monthly orders, spot per-ticket and per-order overage traps, and switch to Built for Shopify certified replacements.
 
 ## CLI Usage
 - Audit a full app stack: `python3 scripts/audit_stack.py --apps helpdesk loop-returns edit-order --orders 1500`
@@ -11,7 +11,7 @@ StackAudit parses 24,117 public Shopify App Store pricing tables to help merchan
 - Filter category by Built for Shopify: `python3 scripts/audit_stack.py --category Subscriptions --bfs-only`
 
 ## Companion Native Extension
-- [EditFlow Self-Service Order Editing & Post-Purchase Upsells](https://checkout-tools.github.io/shopify-order-editing/): Flat-rate ($39/mo, 0% revenue cut) Shopify Customer Account UI Extension for address fixes, size swaps, 30-minute 3PL holds, and native Store Credit exchanges.
+- [EditFlow Self-Service Order Editing & Post-Purchase Upsells](https://application-lifecycle.github.io/shopify-order-editing/): Flat-rate ($39/mo, 0% revenue cut) Shopify Customer Account UI Extension for address fixes, size swaps, 30-minute 3PL holds, and native Store Credit exchanges.
 
 ## Published Guides & Calculators
 - [Compare Shopify app pricing, overage fees, and Built for Shopify alternatives](https://shopping-tools.github.io/shopify-app-alternatives/): Global (shopify app alternatives & true cost calculator)

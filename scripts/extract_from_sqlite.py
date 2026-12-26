@@ -460,8 +460,8 @@ def main() -> None:
         "siteTagline": "Shopify App Alternatives & True Pricing Calculator",
         "repoUrl": "https://github.com/shopping-tools/shopify-app-alternatives",
         "siteBaseUrl": "https://shopping-tools.github.io/shopify-app-alternatives",
-        "companionOrderEditUrl": "https://checkout-tools.github.io/shopify-order-editing/",
-        "companionOrderEditRepo": "https://github.com/checkout-tools/shopify-order-editing",
+        "companionOrderEditUrl": "https://application-lifecycle.github.io/shopify-order-editing/",
+        "companionOrderEditRepo": "https://github.com/application-lifecycle/shopify-order-editing",
         "lastVerified": dt.date.today().isoformat(),
         "storeStats": {
             "totalCatalogApps": int(stats_row["total_catalog"] or 29115),

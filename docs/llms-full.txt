@@ -140,6 +140,16 @@ StackAudit parses 25,896 public Shopify App Store pricing tables to help merchan
 - [Releasit COD Form & Upsells pricing calculator for Shopify: estimate monthly bill by order volume](https://shopping-tools.github.io/shopify-app-alternatives/pricing/releasit-cod-form-upsells-shopify-pricing-calculator.html): Pay later (releasit cod form & upsells pricing shopify)
 - [Monk Free Gift with Purchase pricing calculator for Shopify: estimate monthly bill by order volume](https://shopping-tools.github.io/shopify-app-alternatives/pricing/monk-free-gift-with-purchase-shopify-pricing-calculator.html): Discounts (monk free gift with purchase pricing shopify)
 - [Littledata pricing calculator for Shopify: estimate monthly bill by order volume](https://shopping-tools.github.io/shopify-app-alternatives/pricing/littledata-shopify-pricing-calculator.html): Analytics (littledata pricing shopify)
+- [Best page builder apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/page-builder-apps-for-shopify.html): Page builder (best page builder apps for shopify)
+- [Best inventory sync apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/inventory-sync-apps-for-shopify.html): Inventory sync (best inventory sync apps for shopify)
+- [Best pop-ups apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/pop-ups-apps-for-shopify.html): Pop-ups (best pop-ups apps for shopify)
+- [Best shipping apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/shipping-apps-for-shopify.html): Shipping (best shipping apps for shopify)
+- [Best inventory optimization apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/inventory-optimization-apps-for-shopify.html): Inventory optimization (best inventory optimization apps for shopify)
+- [Best shipping rates apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/shipping-rates-apps-for-shopify.html): Shipping rates (best shipping rates apps for shopify)
+- [Best order editing apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/order-editing-apps-for-shopify.html): Order editing (best order editing apps for shopify)
+- [Best product feeds apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/product-feeds-apps-for-shopify.html): Product feeds (best product feeds apps for shopify)
+- [Best delivery and pickup apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/delivery-and-pickup-apps-for-shopify.html): Delivery and pickup (best delivery and pickup apps for shopify)
+- [Best pay later apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/pay-later-apps-for-shopify.html): Pay later (best pay later apps for shopify)
 
 ## Verified Pricing & Complaint Snapshots (Top 80 Apps)
 - Judge.me Product Reviews App (Product reviews, Built for Shopify): 5.0/5 (51922 reviews, 0% 1-star). Est. $15/mo at 1,500 orders (Awesome: Flat monthly tier).

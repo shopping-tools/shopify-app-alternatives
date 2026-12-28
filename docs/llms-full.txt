@@ -150,6 +150,16 @@ StackAudit parses 25,896 public Shopify App Store pricing tables to help merchan
 - [Best product feeds apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/product-feeds-apps-for-shopify.html): Product feeds (best product feeds apps for shopify)
 - [Best delivery and pickup apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/delivery-and-pickup-apps-for-shopify.html): Delivery and pickup (best delivery and pickup apps for shopify)
 - [Best pay later apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/pay-later-apps-for-shopify.html): Pay later (best pay later apps for shopify)
+- [Best wholesale apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/wholesale-apps-for-shopify.html): Wholesale (best wholesale apps for shopify)
+- [Best pricing optimization apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/pricing-optimization-apps-for-shopify.html): Pricing optimization (best pricing optimization apps for shopify)
+- [Best payment options - other apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/payment-options-other-apps-for-shopify.html): Payment options - Other (best payment options - other apps for shopify)
+- [Best video and livestream apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/video-and-livestream-apps-for-shopify.html): Video and livestream (best video and livestream apps for shopify)
+- [Best currency and translation apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/currency-and-translation-apps-for-shopify.html): Currency and translation (best currency and translation apps for shopify)
+- [Best pre-orders apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/pre-orders-apps-for-shopify.html): Pre-orders (best pre-orders apps for shopify)
+- [Best order tracking apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/order-tracking-apps-for-shopify.html): Order tracking (best order tracking apps for shopify)
+- [Best cart customization apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/cart-customization-apps-for-shopify.html): Cart customization (best cart customization apps for shopify)
+- [Best SMS marketing apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/sms-marketing-apps-for-shopify.html): SMS marketing (best sms marketing apps for shopify)
+- [Best social proof apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/social-proof-apps-for-shopify.html): Social proof (best social proof apps for shopify)
 
 ## Verified Pricing & Complaint Snapshots (Top 80 Apps)
 - Judge.me Product Reviews App (Product reviews, Built for Shopify): 5.0/5 (51922 reviews, 0% 1-star). Est. $15/mo at 1,500 orders (Awesome: Flat monthly tier).

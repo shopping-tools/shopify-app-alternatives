@@ -160,6 +160,16 @@ StackAudit parses 25,896 public Shopify App Store pricing tables to help merchan
 - [Best cart customization apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/cart-customization-apps-for-shopify.html): Cart customization (best cart customization apps for shopify)
 - [Best SMS marketing apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/sms-marketing-apps-for-shopify.html): SMS marketing (best sms marketing apps for shopify)
 - [Best social proof apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/social-proof-apps-for-shopify.html): Social proof (best social proof apps for shopify)
+- [Best wishlists apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/wishlists-apps-for-shopify.html): Wishlists (best wishlists apps for shopify)
+- [Best site optimization - other apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/site-optimization-other-apps-for-shopify.html): Site optimization - Other (best site optimization - other apps for shopify)
+- [Best fraud apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/fraud-apps-for-shopify.html): Fraud (best fraud apps for shopify)
+- [Best store data importer apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/store-data-importer-apps-for-shopify.html): Store data importer (best store data importer apps for shopify)
+- [Best workflow automation apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/workflow-automation-apps-for-shopify.html): Workflow automation (best workflow automation apps for shopify)
+- [Best product comparison apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/product-comparison-apps-for-shopify.html): Product comparison (best product comparison apps for shopify)
+- [Best blogs apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/blogs-apps-for-shopify.html): Blogs (best blogs apps for shopify)
+- [Best helpdesk apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/helpdesk-apps-for-shopify.html): Helpdesk (best helpdesk apps for shopify)
+- [Best invoices and receipts apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/invoices-and-receipts-apps-for-shopify.html): Invoices and receipts (best invoices and receipts apps for shopify)
+- [Best navigation and menus apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/navigation-and-menus-apps-for-shopify.html): Navigation and menus (best navigation and menus apps for shopify)
 
 ## Verified Pricing & Complaint Snapshots (Top 80 Apps)
 - Judge.me Product Reviews App (Product reviews, Built for Shopify): 5.0/5 (51922 reviews, 0% 1-star). Est. $15/mo at 1,500 orders (Awesome: Flat monthly tier).

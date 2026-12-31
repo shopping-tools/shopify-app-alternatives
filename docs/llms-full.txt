@@ -180,6 +180,16 @@ StackAudit parses 25,896 public Shopify App Store pricing tables to help merchan
 - [Best 3d/ar/vr apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/3d-ar-vr-apps-for-shopify.html): 3D/AR/VR (best 3d/ar/vr apps for shopify)
 - [Best product display - other apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/product-display-other-apps-for-shopify.html): Product display - Other (best product display - other apps for shopify)
 - [Best print on demand (pod) apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/print-on-demand-pod-apps-for-shopify.html): Print on demand (POD) (best print on demand (pod) apps for shopify)
+- [Best legal apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/legal-apps-for-shopify.html): Legal (best legal apps for shopify)
+- [Best ERP apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/erp-apps-for-shopify.html): ERP (best erp apps for shopify)
+- [Best product content apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/product-content-apps-for-shopify.html): Product content (best product content apps for shopify)
+- [Best security - other apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/security-other-apps-for-shopify.html): Security - Other (best security - other apps for shopify)
+- [Best digital products apps for Shopify: real pricing and speed](https://shopping-tools.github.io/shopify-app-alternatives/best/digital-products-apps-for-shopify.html): Digital products (best digital products apps for shopify)
+- [Best Yotpo alternatives for Shopify: pricing and overage breakdown](https://shopping-tools.github.io/shopify-app-alternatives/alternatives/yotpo-for-shopify.html): Loyalty and rewards (yotpo alternative for shopify)
+- [Best Bold Bundles alternatives for Shopify: pricing and overage breakdown](https://shopping-tools.github.io/shopify-app-alternatives/alternatives/bold-bundles-for-shopify.html): Product bundles (bold bundles alternative for shopify)
+- [Best Zonos Duty and Tax alternatives for Shopify: pricing and overage breakdown](https://shopping-tools.github.io/shopify-app-alternatives/alternatives/zonos-duty-and-tax-for-shopify.html): Shipping rates (zonos duty and tax alternative for shopify)
+- [Best Amplified Email & Abandon Cart alternatives for Shopify: pricing and overage breakdown](https://shopping-tools.github.io/shopify-app-alternatives/alternatives/amplified-email-abandon-cart-for-shopify.html): Abandoned cart (amplified email & abandon cart alternative for shopify)
+- [Best Zendrop alternatives for Shopify: pricing and overage breakdown](https://shopping-tools.github.io/shopify-app-alternatives/alternatives/zendrop-for-shopify.html): Dropshipping (zendrop alternative for shopify)
 
 ## Verified Pricing & Complaint Snapshots (Top 80 Apps)
 - Judge.me Product Reviews App (Product reviews, Built for Shopify): 5.0/5 (51922 reviews, 0% 1-star). Est. $15/mo at 1,500 orders (Awesome: Flat monthly tier).
